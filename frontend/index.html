@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>МаркетПлюс — Интернет-магазин</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="/" class="logo">🛒 Маркет<span>Плюс</span></a>
+
+    <div class="header-search">
+      <input type="text" id="header-search" placeholder="Поиск товаров..." autocomplete="off">
+      <button id="header-search-btn">🔍</button>
+    </div>
+
+    <nav class="header-nav">
+      <a href="/pages/catalog.html" class="nav-link">
+        <span class="nav-icon">🏪</span>
+        <span>Каталог</span>
+      </a>
+      <a href="/pages/favorites.html" class="nav-link" id="nav-favorites">
+        <span class="nav-icon">❤️</span>
+        <span>Избранное</span>
+      </a>
+      <a href="/pages/cart.html" class="nav-link" id="nav-cart">
+        <span class="nav-icon">🛒</span>
+        <span>Корзина</span>
+        <span class="nav-badge hidden" id="cart-badge">0</span>
+      </a>
+      <a href="/pages/login.html" class="nav-link" id="nav-login">
+        <span class="nav-icon">👤</span>
+        <span>Войти</span>
+      </a>
+      <a href="/pages/profile.html" class="nav-link hidden" id="nav-profile">
+        <span class="nav-icon">👤</span>
+        <span class="nav-label">Профиль</span>
+      </a>
+      <a href="/pages/admin/dashboard.html" class="nav-link hidden" id="nav-admin">
+        <span class="nav-icon">⚙️</span>
+        <span>Админ</span>
+      </a>
+      <a href="#" class="nav-link hidden" id="nav-logout">
+        <span class="nav-icon">🚪</span>
+        <span>Выйти</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>Товары народного потребления</h1>
+    <p>Всё необходимое для дома и семьи по выгодным ценам с доставкой</p>
+    <div class="search-bar">
+      <input type="text" id="hero-search" placeholder="Что ищете? Например: порошок, кофе, шампунь...">
+      <button id="hero-search-btn">Найти</button>
+    </div>
+  </div>
+</section>
+
+<!-- КАТЕГОРИИ -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Категории <span>товаров</span></h2>
+    <div class="categories-grid" id="categories-grid">
+      <div class="page-loader"><div class="spinner"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ПОПУЛЯРНЫЕ ТОВАРЫ -->
+<section class="section" style="background:white;padding:3rem 0">
+  <div class="container">
+    <div class="d-flex justify-between align-center mb-8">
+      <h2 class="section-title" style="margin-bottom:0">Популярные <span>товары</span></h2>
+      <a href="/pages/catalog.html" class="btn btn-outline">Все товары →</a>
+    </div>
+    <div class="products-grid" id="featured-products">
+      <div class="page-loader"><div class="spinner"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРЕИМУЩЕСТВА -->
+<section class="section">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;text-align:center">
+      <div>
+        <div style="font-size:3rem;margin-bottom:1rem">🚚</div>
+        <h3 style="margin-bottom:0.5rem">Быстрая доставка</h3>
+        <p class="text-muted">Доставляем по всей России в течение 1-3 дней</p>
+      </div>
+      <div>
+        <div style="font-size:3rem;margin-bottom:1rem">✅</div>
+        <h3 style="margin-bottom:0.5rem">Гарантия качества</h3>
+        <p class="text-muted">Только проверенные товары от надёжных производителей</p>
+      </div>
+      <div>
+        <div style="font-size:3rem;margin-bottom:1rem">💳</div>
+        <h3 style="margin-bottom:0.5rem">Удобная оплата</h3>
+        <p class="text-muted">Наличными, картой или онлайн — выбирайте удобный способ</p>
+      </div>
+      <div>
+        <div style="font-size:3rem;margin-bottom:1rem">🔄</div>
+        <h3 style="margin-bottom:0.5rem">Лёгкий возврат</h3>
+        <p class="text-muted">Возврат товара в течение 14 дней без лишних вопросов</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo">🛒 Маркет<span>Плюс</span></a>
+        <p>Интернет-магазин товаров народного потребления. Всё для вашего дома и семьи.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" title="ВКонтакте">VK</a>
+          <a href="#" class="social-link" title="Telegram">TG</a>
+          <a href="#" class="social-link" title="Instagram">IG</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Магазин</h4>
+        <ul>
+          <li><a href="/pages/catalog.html">Каталог</a></li>
+          <li><a href="/pages/about.html">О нас</a></li>
+          <li><a href="/pages/contact.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Покупателям</h4>
+        <ul>
+          <li><a href="/pages/cart.html">Корзина</a></li>
+          <li><a href="/pages/orders.html">Мои заказы</a></li>
+          <li><a href="/pages/profile.html">Личный кабинет</a></li>
+          <li><a href="/pages/favorites.html">Избранное</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Поддержка</h4>
+        <ul>
+          <li><a href="/pages/chat.html">Онлайн-чат</a></li>
+          <li><a href="/pages/contact.html">Обратная связь</a></li>
+          <li><a href="tel:+78001234567">8-800-123-45-67</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 МаркетПлюс. Все права защищены.</span>
+      <span>Дипломный проект</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/utils.js"></script>
+<script src="/js/notifications.js"></script>
+<script src="/js/auth.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  const icons = ['🧹','🥫','🧴','🏠','🧸','🐾'];
+
+  // Загружаем категории
+  const categoriesGrid = document.getElementById('categories-grid');
+  try {
+    const { categories } = await api.categories.getAll();
+    categoriesGrid.innerHTML = categories.map((c, i) => `
+      <a href="/pages/catalog.html?category_id=${c.id}" class="category-card">
+        <div class="category-icon">${icons[i % icons.length]}</div>
+        <div class="category-name">${utils.escapeHtml(c.name)}</div>
+      </a>
+    `).join('');
+  } catch {
+    categoriesGrid.innerHTML = '<p class="text-muted">Ошибка загрузки категорий</p>';
+  }
+
+  // Загружаем популярные товары
+  const featuredGrid = document.getElementById('featured-products');
+  try {
+    const { data: products } = await api.products.getAll({ limit: 8, sort: 'created_at', order: 'desc' });
+    featuredGrid.innerHTML = products.map((p) => {
+      const discount = utils.discountPercent(p.price, p.old_price);
+      return `
+        <div class="product-card">
+          <div class="product-image">
+            <a href="/pages/product.html?id=${p.id}">
+              <img src="${utils.productImage(p.image)}" alt="${utils.escapeHtml(p.name)}" loading="lazy">
+            </a>
+            ${discount > 0 ? `<span class="product-badge">-${discount}%</span>` : ''}
+          </div>
+          <div class="product-body">
+            ${p.category_name ? `<div class="product-category">${p.category_name}</div>` : ''}
+            <a href="/pages/product.html?id=${p.id}" class="product-name">${utils.escapeHtml(p.name)}</a>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-current">${utils.formatPrice(p.price)}</span>
+                ${p.old_price ? `<span class="price-old">${utils.formatPrice(p.old_price)}</span>` : ''}
+              </div>
+              <button class="btn btn-primary btn-sm add-to-cart" data-id="${p.id}" ${p.stock === 0 ? 'disabled' : ''}>
+                ${p.stock === 0 ? 'Нет' : '🛒'}
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    featuredGrid.querySelectorAll('.add-to-cart').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        if (!auth.requireAuth()) return;
+        try {
+          await api.cart.add({ product_id: parseInt(btn.dataset.id), quantity: 1 });
+          notifications.success('Товар добавлен в корзину');
+        } catch (err) {
+          notifications.error(err.message);
+        }
+      });
+    });
+  } catch {
+    featuredGrid.innerHTML = '<p class="text-muted">Ошибка загрузки товаров</p>';
+  }
+
+  // Поиск
+  const heroSearch = document.getElementById('hero-search');
+  const heroSearchBtn = document.getElementById('hero-search-btn');
+  const headerSearch = document.getElementById('header-search');
+  const headerSearchBtn = document.getElementById('header-search-btn');
+
+  function doSearch(query) {
+    if (query.trim()) {
+      window.location.href = `/pages/catalog.html?search=${encodeURIComponent(query.trim())}`;
+    }
+  }
+
+  heroSearchBtn?.addEventListener('click', () => doSearch(heroSearch.value));
+  heroSearch?.addEventListener('keydown', (e) => { if (e.key === 'Enter') doSearch(heroSearch.value); });
+  headerSearchBtn?.addEventListener('click', () => doSearch(headerSearch.value));
+  headerSearch?.addEventListener('keydown', (e) => { if (e.key === 'Enter') doSearch(headerSearch.value); });
+
+  // Счётчик корзины
+  if (auth.isLoggedIn()) {
+    try {
+      const { items } = await api.cart.get();
+      const badge = document.getElementById('cart-badge');
+      if (badge && items.length > 0) {
+        badge.textContent = items.length;
+        badge.classList.remove('hidden');
+      }
+    } catch {}
+  }
+});
+</script>
+</body>
+</html>

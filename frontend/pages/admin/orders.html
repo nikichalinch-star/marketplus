@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заказы — Админ-панель</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <a href="/" class="logo">🛒 Маркет<span>Плюс</span></a>
+    <nav class="header-nav">
+      <a href="/" class="nav-link"><span class="nav-icon">🏪</span><span>Магазин</span></a>
+      <a href="#" class="nav-link" id="nav-logout"><span class="nav-icon">🚪</span><span>Выйти</span></a>
+    </nav>
+  </div>
+</header>
+
+<div class="admin-layout">
+  <aside class="admin-sidebar">
+    <div class="admin-sidebar-title">Администрирование</div>
+    <nav class="admin-nav">
+      <a href="/pages/admin/dashboard.html"><span class="nav-icon">📊</span> Дашборд</a>
+      <a href="/pages/admin/products.html"><span class="nav-icon">🛍️</span> Товары</a>
+      <a href="/pages/admin/categories.html"><span class="nav-icon">📂</span> Категории</a>
+      <a href="/pages/admin/orders.html" class="active"><span class="nav-icon">📦</span> Заказы</a>
+      <a href="/pages/admin/users.html"><span class="nav-icon">👥</span> Пользователи</a>
+    </nav>
+  </aside>
+
+  <main class="admin-content">
+    <div class="admin-page-header">
+      <h1 class="admin-page-title">📦 Заказы</h1>
+    </div>
+
+    <div class="admin-filters">
+      <select id="status-filter">
+        <option value="">Все статусы</option>
+        <option value="new">Новые</option>
+        <option value="processing">В обработке</option>
+        <option value="shipped">Отправлены</option>
+        <option value="delivered">Доставлены</option>
+        <option value="cancelled">Отменены</option>
+      </select>
+    </div>
+
+    <div class="table-wrapper">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Покупатель</th>
+            <th>Сумма</th>
+            <th>Статус</th>
+            <th>Дата</th>
+            <th>Действия</th>
+          </tr>
+        </thead>
+        <tbody id="orders-table-body">
+          <tr><td colspan="6" class="text-center">Загрузка...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pagination" id="pagination"></div>
+  </main>
+</div>
+
+<script src="/js/api.js"></script>
+<script src="/js/utils.js"></script>
+<script src="/js/notifications.js"></script>
+<script src="/js/auth.js"></script>
+<script src="/js/admin/orders.js"></script>
+</body>
+</html>

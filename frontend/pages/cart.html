@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина — МаркетПлюс</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <a href="/" class="logo">🛒 Маркет<span>Плюс</span></a>
+    <nav class="header-nav">
+      <a href="/pages/catalog.html" class="nav-link"><span class="nav-icon">🏪</span><span>Каталог</span></a>
+      <a href="/pages/favorites.html" class="nav-link"><span class="nav-icon">❤️</span><span>Избранное</span></a>
+      <a href="/pages/cart.html" class="nav-link"><span class="nav-icon">🛒</span><span>Корзина</span></a>
+      <a href="/pages/login.html" class="nav-link" id="nav-login"><span class="nav-icon">👤</span><span>Войти</span></a>
+      <a href="/pages/profile.html" class="nav-link hidden" id="nav-profile"><span class="nav-icon">👤</span><span class="nav-label">Профиль</span></a>
+      <a href="/pages/admin/dashboard.html" class="nav-link hidden" id="nav-admin"><span class="nav-icon">⚙️</span><span>Админ</span></a>
+      <a href="#" class="nav-link hidden" id="nav-logout"><span class="nav-icon">🚪</span><span>Выйти</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container section">
+    <nav class="breadcrumb">
+      <a href="/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Корзина</span>
+    </nav>
+
+    <h1 class="section-title">Корзина</h1>
+
+    <div class="checkout-layout">
+      <div>
+        <div class="card">
+          <div class="card-body">
+            <div id="cart-items">
+              <div class="page-loader"><div class="spinner"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex justify-between mt-4">
+          <button id="clear-cart-btn" class="btn btn-ghost" disabled>🗑️ Очистить корзину</button>
+          <a href="/pages/catalog.html" class="btn btn-outline">← Продолжить покупки</a>
+        </div>
+      </div>
+
+      <div class="order-summary">
+        <h3 class="order-summary-title">Итого</h3>
+        <div class="order-total">
+          <span>К оплате:</span>
+          <span id="cart-total">0 ₽</span>
+        </div>
+        <button id="checkout-btn" class="btn btn-primary btn-block btn-lg mt-4" disabled>
+          Оформить заказ →
+        </button>
+        <p class="text-muted text-center mt-4" style="font-size:0.8rem">
+          Доставка рассчитывается при оформлении
+        </p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2024 МаркетПлюс</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/utils.js"></script>
+<script src="/js/notifications.js"></script>
+<script src="/js/auth.js"></script>
+<script src="/js/cart.js"></script>
+</body>
+</html>

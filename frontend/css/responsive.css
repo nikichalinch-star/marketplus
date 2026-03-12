@@ -1,0 +1,166 @@
+/* === АДАПТИВНОСТЬ === */
+
+/* Планшеты (до 1024px) */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-6);
+  }
+
+  .catalog-layout {
+    grid-template-columns: 220px 1fr;
+    gap: var(--spacing-6);
+  }
+
+  .checkout-layout {
+    grid-template-columns: 1fr 320px;
+  }
+
+  .product-detail {
+    gap: var(--spacing-8);
+  }
+}
+
+/* Мобильные (до 768px) */
+@media (max-width: 768px) {
+  :root {
+    --container-padding: 1rem;
+  }
+
+  /* Header */
+  .header-search {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .header-nav .nav-link span:not(.nav-icon):not(.nav-badge) {
+    display: none;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: var(--spacing-2);
+    text-align: center;
+  }
+
+  /* Каталог */
+  .catalog-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    display: none;
+  }
+
+  .sidebar.open {
+    display: block;
+  }
+
+  /* Товары */
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-3);
+  }
+
+  /* Категории */
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Hero */
+  .hero h1 {
+    font-size: var(--font-size-2xl);
+  }
+
+  .hero p {
+    font-size: var(--font-size-base);
+  }
+
+  /* Чекаут */
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary {
+    position: static;
+    order: -1;
+  }
+
+  /* Профиль */
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  /* Товар */
+  .product-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .product-gallery {
+    position: static;
+  }
+
+  /* Форма */
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Таблица */
+  .table th:nth-child(n+4),
+  .table td:nth-child(n+4) {
+    display: none;
+  }
+
+  /* Корзина */
+  .cart-item {
+    flex-wrap: wrap;
+  }
+
+  /* Чат */
+  .chat-container {
+    height: calc(100vh - var(--header-height) - 80px);
+  }
+
+  .chat-message {
+    max-width: 85%;
+  }
+}
+
+/* Маленькие мобильные (до 480px) */
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: var(--font-size-xl);
+  }
+
+  .product-actions {
+    flex-direction: column;
+  }
+
+  .pagination {
+    gap: var(--spacing-1);
+  }
+
+  .pagination button {
+    width: 36px;
+    height: 36px;
+    font-size: var(--font-size-xs);
+  }
+}

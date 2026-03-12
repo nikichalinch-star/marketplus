@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — МаркетПлюс</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <a href="/" class="logo">🛒 Маркет<span>Плюс</span></a>
+    <nav class="header-nav">
+      <a href="/pages/catalog.html" class="nav-link"><span class="nav-icon">🏪</span><span>Каталог</span></a>
+      <a href="/pages/cart.html" class="nav-link"><span class="nav-icon">🛒</span><span>Корзина</span></a>
+      <a href="/pages/login.html" class="nav-link" id="nav-login"><span class="nav-icon">👤</span><span>Войти</span></a>
+      <a href="/pages/profile.html" class="nav-link hidden" id="nav-profile"><span class="nav-icon">👤</span><span class="nav-label">Профиль</span></a>
+      <a href="/pages/admin/dashboard.html" class="nav-link hidden" id="nav-admin"><span class="nav-icon">⚙️</span><span>Админ</span></a>
+      <a href="#" class="nav-link hidden" id="nav-logout"><span class="nav-icon">🚪</span><span>Выйти</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section style="background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);color:white;padding:4rem 0;text-align:center">
+    <div class="container">
+      <h1 style="font-size:2.5rem;font-weight:800;margin-bottom:1rem">О компании МаркетПлюс</h1>
+      <p style="font-size:1.125rem;opacity:0.9;max-width:600px;margin:0 auto">Мы работаем с 2020 года и помогаем тысячам семей обеспечивать свои дома всем необходимым</p>
+    </div>
+  </section>
+
+  <div class="container section">
+    <!-- Наша история -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;margin-bottom:4rem">
+      <div>
+        <h2 style="font-size:2rem;font-weight:800;margin-bottom:1.5rem">Наша история</h2>
+        <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:1rem">
+          МаркетПлюс был основан в 2020 году с простой идеей: сделать покупку товаров народного потребления максимально удобной и выгодной для каждой семьи.
+        </p>
+        <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:1rem">
+          Мы начинали с небольшого ассортимента бытовой химии и продуктов питания, а сегодня предлагаем более 500 наименований товаров в 6 категориях.
+        </p>
+        <p style="color:var(--text-secondary);line-height:1.8">
+          Наша миссия — обеспечить каждую семью качественными товарами по честным ценам с удобной доставкой прямо до двери.
+        </p>
+      </div>
+      <div style="background:var(--gray-100);border-radius:var(--border-radius-xl);padding:3rem;text-align:center">
+        <div style="font-size:5rem;margin-bottom:1rem">🏪</div>
+        <div style="font-size:2rem;font-weight:800;color:var(--primary)">4 года</div>
+        <div class="text-muted">на рынке</div>
+      </div>
+    </div>
+
+    <!-- Цифры -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-bottom:4rem;text-align:center">
+      <div class="card" style="padding:2rem">
+        <div style="font-size:2.5rem;font-weight:800;color:var(--primary)">500+</div>
+        <div class="text-muted">товаров в каталоге</div>
+      </div>
+      <div class="card" style="padding:2rem">
+        <div style="font-size:2.5rem;font-weight:800;color:var(--success)">10 000+</div>
+        <div class="text-muted">довольных клиентов</div>
+      </div>
+      <div class="card" style="padding:2rem">
+        <div style="font-size:2.5rem;font-weight:800;color:var(--secondary)">50 000+</div>
+        <div class="text-muted">выполненных заказов</div>
+      </div>
+      <div class="card" style="padding:2rem">
+        <div style="font-size:2.5rem;font-weight:800;color:var(--danger)">4.8 ⭐</div>
+        <div class="text-muted">средняя оценка</div>
+      </div>
+    </div>
+
+    <!-- Наши ценности -->
+    <h2 style="font-size:2rem;font-weight:800;text-align:center;margin-bottom:2rem">Наши ценности</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem">
+      <div class="card" style="padding:2rem;text-align:center">
+        <div style="font-size:3rem;margin-bottom:1rem">🤝</div>
+        <h3 style="margin-bottom:0.75rem">Честность</h3>
+        <p class="text-muted">Прозрачные цены без скрытых комиссий. Что видите — то и платите.</p>
+      </div>
+      <div class="card" style="padding:2rem;text-align:center">
+        <div style="font-size:3rem;margin-bottom:1rem">⭐</div>
+        <h3 style="margin-bottom:0.75rem">Качество</h3>
+        <p class="text-muted">Только проверенные товары от надёжных производителей и поставщиков.</p>
+      </div>
+      <div class="card" style="padding:2rem;text-align:center">
+        <div style="font-size:3rem;margin-bottom:1rem">💚</div>
+        <h3 style="margin-bottom:0.75rem">Забота</h3>
+        <p class="text-muted">Служба поддержки работает 7 дней в неделю и всегда готова помочь.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo">🛒 Маркет<span>Плюс</span></a>
+        <p>Интернет-магазин товаров народного потребления.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Магазин</h4>
+        <ul>
+          <li><a href="/pages/catalog.html">Каталог</a></li>
+          <li><a href="/pages/about.html">О нас</a></li>
+          <li><a href="/pages/contact.html">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 МаркетПлюс</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/utils.js"></script>
+<script src="/js/notifications.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

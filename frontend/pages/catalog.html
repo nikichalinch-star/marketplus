@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — МаркетПлюс</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <a href="/" class="logo">🛒 Маркет<span>Плюс</span></a>
+    <div class="header-search">
+      <input type="text" id="header-search" placeholder="Поиск товаров...">
+      <button id="header-search-btn">🔍</button>
+    </div>
+    <nav class="header-nav">
+      <a href="/pages/catalog.html" class="nav-link"><span class="nav-icon">🏪</span><span>Каталог</span></a>
+      <a href="/pages/favorites.html" class="nav-link"><span class="nav-icon">❤️</span><span>Избранное</span></a>
+      <a href="/pages/cart.html" class="nav-link"><span class="nav-icon">🛒</span><span>Корзина</span><span class="nav-badge hidden" id="cart-badge">0</span></a>
+      <a href="/pages/login.html" class="nav-link" id="nav-login"><span class="nav-icon">👤</span><span>Войти</span></a>
+      <a href="/pages/profile.html" class="nav-link hidden" id="nav-profile"><span class="nav-icon">👤</span><span class="nav-label">Профиль</span></a>
+      <a href="/pages/admin/dashboard.html" class="nav-link hidden" id="nav-admin"><span class="nav-icon">⚙️</span><span>Админ</span></a>
+      <a href="#" class="nav-link hidden" id="nav-logout"><span class="nav-icon">🚪</span><span>Выйти</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container section">
+    <nav class="breadcrumb">
+      <a href="/">Главная</a>
+      <span class="breadcrumb-sep">›</span>
+      <span>Каталог</span>
+    </nav>
+
+    <div class="catalog-layout">
+      <!-- Сайдбар с фильтрами -->
+      <aside class="sidebar" id="sidebar">
+        <h3 class="sidebar-title">Фильтры</h3>
+
+        <div class="filter-group">
+          <label>Категории</label>
+          <ul class="category-list" id="category-list">
+            <li><div class="spinner" style="width:20px;height:20px;border-width:2px"></div></li>
+          </ul>
+        </div>
+
+        <div class="filter-group">
+          <label>Цена, ₽</label>
+          <form id="filter-form">
+            <div class="price-range">
+              <input type="number" name="min_price" placeholder="От" min="0">
+              <span>—</span>
+              <input type="number" name="max_price" placeholder="До" min="0">
+            </div>
+            <div style="display:flex;gap:0.5rem;margin-top:0.75rem">
+              <button type="submit" class="btn btn-primary btn-sm" style="flex:1">Применить</button>
+              <button type="reset" class="btn btn-ghost btn-sm">Сброс</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="filter-group">
+          <label>Поиск</label>
+          <input type="text" id="catalog-search" class="form-control" placeholder="Название товара...">
+        </div>
+      </aside>
+
+      <!-- Основной контент -->
+      <div>
+        <div class="catalog-toolbar">
+          <span id="products-count" class="catalog-count">Загрузка...</span>
+          <select id="sort-select" class="sort-select">
+            <option value="created_at_desc">Новинки</option>
+            <option value="price_asc">Цена: по возрастанию</option>
+            <option value="price_desc">Цена: по убыванию</option>
+            <option value="name_asc">Название: А-Я</option>
+          </select>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+          <div class="page-loader"><div class="spinner"></div></div>
+        </div>
+
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2024 МаркетПлюс</span>
+      <a href="/" style="color:var(--gray-500)">На главную</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/utils.js"></script>
+<script src="/js/notifications.js"></script>
+<script src="/js/auth.js"></script>
+<script src="/js/catalog.js"></script>
+<script>
+// Поиск в хедере
+document.getElementById('header-search-btn')?.addEventListener('click', () => {
+  const q = document.getElementById('header-search').value;
+  if (q) window.location.href = `/pages/catalog.html?search=${encodeURIComponent(q)}`;
+});
+document.getElementById('header-search')?.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') {
+    const q = e.target.value;
+    if (q) window.location.href = `/pages/catalog.html?search=${encodeURIComponent(q)}`;
+  }
+});
+</script>
+</body>
+</html>
